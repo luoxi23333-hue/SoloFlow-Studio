@@ -1,0 +1,16 @@
+# 用户个人配置
+IP_PROFILE.md
+
+# 数据文件（包含用户创作进度）
+data/content-calendar.md
+data/latest-review.md
+data/session-history.md
+data/idea-board/
+
+# 系统文件
+.DS_Store
+*.swp
+*.swo
+
+# 脚本日志
+*.log
